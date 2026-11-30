@@ -25,7 +25,7 @@
 <main>
   <p class="eyebrow">Mis Gastos</p>
   <h1>Política de Privacidad</h1>
-  <p class="meta">Última actualización: <strong>25 de septiembre de 2026</strong> · Aplica a la app móvil Mis Gastos (<code>com.cavaldev.misgastos</code>), desarrollada y operada por <strong>Carlos Valerio</strong>.</p>
+  <p class="meta">Última actualización: <strong>30 de noviembre de 2026</strong> · Aplica a la app móvil Mis Gastos (<code>com.cavaldev.misgastos</code>), desarrollada y operada por <strong>Carlos Valerio</strong>.</p>
 
   <p>Esta política explica, en lenguaje simple, qué datos recolecta Mis Gastos, para qué los usamos, con quién los compartimos y qué derechos tenés sobre ellos.</p>
 
@@ -38,20 +38,22 @@
     <tbody>
       <tr><td>Cuenta</td><td>Nombre, email y foto de perfil</td><td>Tu cuenta de Google, al iniciar sesión</td></tr>
       <tr><td>Actividad financiera</td><td>Gastos, deudas, categorías, montos, descripciones, grupos y sus miembros, listas, metas de ahorro e ingresos de referencia (opcionales)</td><td>Lo que vos cargás en la app</td></tr>
-      <tr><td>Gamificación</td><td>Puntos, avatares desbloqueados, código y actividad de referidos, días sin publicidad ganados</td><td>Generado por tu uso de la app</td></tr>
-      <tr><td>Preferencias</td><td>Horario configurado para el recordatorio diario</td><td>Lo que configurás en Ajustes</td></tr>
+      <tr><td>Gamificación</td><td>Puntos, avatares, insignias de hábito, código de referido, quién te invitó o a quién invitaste, días sin publicidad ganados</td><td>Generado por tu uso de la app</td></tr>
+      <tr><td>Instalación</td><td>El código de referido o de invitación que viene dentro del enlace de Google Play con el que instalaste la app</td><td>Google Play (Install Referrer), una sola vez al abrir la app por primera vez</td></tr>
+      <tr><td>Notificaciones</td><td>Identificador de notificaciones push del dispositivo y tus preferencias de avisos (incluido el horario del recordatorio diario)</td><td>Tu dispositivo, si permitís las notificaciones; lo que configurás en Ajustes</td></tr>
       <tr><td>Compras</td><td>Estado de la suscripción Premium (activa/expirada), historial de transacciones</td><td>Google Play Billing, a través de RevenueCat</td></tr>
-      <tr><td>Publicidad</td><td>Identificador de publicidad del dispositivo, dirección IP y datos técnicos del dispositivo, interacciones con los anuncios (impresiones y clics)</td><td>Google AdMob, si no tenés Premium activo</td></tr>
+      <tr><td>Publicidad</td><td>Identificador de publicidad del dispositivo, dirección IP y la ubicación aproximada que se deduce de ella, datos técnicos del dispositivo, interacciones con los anuncios (impresiones y clics) y datos de diagnóstico del SDK</td><td>Google AdMob, si no tenés Premium activo</td></tr>
       <tr><td>Técnicos</td><td>Registros de inicio de sesión y errores (fecha, dirección IP, tipo de evento)</td><td>Generados automáticamente por nuestra infraestructura (Supabase)</td></tr>
     </tbody>
   </table>
-  <p>No pedimos ni accedemos a tu cámara, galería de fotos, contactos ni ubicación.</p>
+  <p>No pedimos ni accedemos a tu cámara, galería de fotos, contactos ni a la ubicación precisa (GPS) de tu dispositivo.</p>
 
   <h2><span class="num">3.</span> Para qué usamos tus datos</h2>
   <ul>
     <li>Crear y mantener tu cuenta, y sincronizar tus datos entre dispositivos.</li>
     <li>Mostrarte tus gastos, deudas y las de los grupos de los que formás parte.</li>
-    <li>Enviarte el recordatorio diario que vos configuraste (una notificación local en tu dispositivo).</li>
+    <li>Enviarte el recordatorio diario que vos configuraste (una notificación local en tu dispositivo) y avisos sobre tus espacios compartidos, deudas e invitaciones (notificaciones push), según tus preferencias.</li>
+    <li>Registrar a quién invitaste y quién te invitó, para otorgar los puntos y los días sin publicidad del programa de referidos.</li>
     <li>Procesar y validar tu suscripción Premium.</li>
     <li>Mostrar publicidad si no tenés Premium, y medir su rendimiento.</li>
     <li>Detectar errores, prevenir abuso y mantener la app funcionando de forma segura.</li>
@@ -63,14 +65,19 @@
     <li><strong>Supabase</strong> — aloja nuestra base de datos y gestiona el inicio de sesión. Tus datos viajan cifrados y están protegidos por reglas de acceso que impiden que un usuario vea los datos de otro fuera de sus grupos.</li>
     <li><strong>Google</strong> — provee el inicio de sesión (Google Sign-In), el sistema de pagos (Google Play Billing) y la red publicitaria (AdMob).</li>
     <li><strong>RevenueCat</strong> — gestiona el estado de tu suscripción Premium a partir de las compras que procesa Google Play.</li>
+    <li><strong>Expo (Expo Push Notifications) y Google Firebase Cloud Messaging</strong> — entregan las notificaciones push a tu dispositivo. Reciben el identificador de notificaciones y el texto del aviso.</li>
   </ul>
+  <p>Estos proveedores pueden procesar tus datos en servidores ubicados fuera de tu país (por ejemplo, en Estados Unidos o la Unión Europea), con medidas de seguridad equivalentes a las descritas en esta política.</p>
   <p>Cada uno de estos proveedores procesa datos según sus propias políticas de privacidad. Podés revisar la de Google en <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
-  <p>Dentro de un mismo grupo compartido de la app, los demás miembros pueden ver los gastos y deudas que cargues en ese grupo — eso es parte del funcionamiento normal de la función de grupos, no un tercero externo. Tus ingresos de referencia, en cambio, son solo tuyos: nadie de tus espacios compartidos puede verlos.</p>
+  <p>Dentro de un mismo espacio compartido de la app, los demás miembros pueden ver tu nombre, tu avatar, los gastos y deudas que cargues en ese espacio y los puntos que ganaste en el mes, en el ranking del espacio. Tus insignias de hábito solo se muestran si activás esa opción. Eso es parte del funcionamiento normal de los espacios compartidos, no un tercero externo. Tu espacio Personal y tus ingresos de referencia, en cambio, son solo tuyos: nadie más puede verlos.</p>
+  <p>Cuando alguien se une a la app con tu código o con una invitación tuya, recibís un aviso de que se sumó, sin otros datos de esa persona.</p>
 
   <h2><span class="num">5.</span> Anuncios</h2>
   <p>Si no tenés Premium activo, la app muestra anuncios provistos por Google AdMob, que puede usar identificadores del dispositivo para mostrar publicidad relevante. Podés limitar la personalización de anuncios desde la configuración de privacidad de tu propio dispositivo Android (Configuración → Privacidad → Anuncios). Suscribirte a Premium elimina los anuncios por completo mientras la suscripción esté activa.</p>
   <p><strong>Consentimiento.</strong> Si estás en la Unión Europea, el Espacio Económico Europeo, el Reino Unido o Suiza, antes de pedir anuncios te mostramos el formulario de consentimiento de Google (UMP): podés aceptar o rechazar la publicidad personalizada. Mientras no lo resuelvas, la app no pide anuncios. Podés cambiar tu elección en cualquier momento desde <strong>Ajustes → Opciones de privacidad de anuncios</strong> (disponible cuando corresponde por tu región).</p>
   <p><strong>Anuncio con recompensa.</strong> Además de los anuncios en pantalla, la app ofrece un anuncio opcional con recompensa («Ver anuncio»: +10 puntos) que solo se muestra si lo tocás vos. Para mostrar y medir los anuncios, Google AdMob puede recopilar tu identificador de publicidad, tu dirección IP, datos técnicos del dispositivo e interacciones con los anuncios. No enviamos a Google tus gastos, deudas, grupos ni ningún dato que cargues en la app.</p>
+
+  <p><strong>Si preferís no ver anuncios personalizados:</strong> podés restablecer o borrar tu identificador de publicidad desde la configuración de Android (Configuración → Privacidad → Anuncios). La app no usa tus datos financieros para elegir qué anuncios mostrarte.</p>
 
   <h2><span class="num">6.</span> Seguridad</h2>
   <p>Tus datos se transmiten cifrados (HTTPS) y se almacenan en Supabase con reglas de seguridad a nivel de fila (Row Level Security) que restringen el acceso solo a tu propia información y a la de los grupos de los que formás parte. Ningún sistema es 100% infalible, pero tomamos medidas razonables para proteger tu información.</p>
@@ -88,13 +95,15 @@
     <li>Exportar tus datos en un formato legible.</li>
   </ul>
   <p><strong>Eliminar tu cuenta:</strong> podés hacerlo vos mismo desde la app, en <strong>Ajustes → Eliminar mi cuenta</strong>, o pedirlo sin la app siguiendo los pasos de <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
-  <p>Para ejercer cualquiera de estos derechos, escribinos a <a href="mailto:cvaleriocenteno.88@gmail.com">cvaleriocenteno.88@gmail.com</a> desde el mismo email asociado a tu cuenta de Google.</p>
+  <p>Para ejercer cualquiera de estos derechos, escribinos a <a href="mailto:cvaleriocenteno.88@gmail.com">cvaleriocenteno.88@gmail.com</a> desde el mismo email asociado a tu cuenta de Google. Te respondemos dentro de los 10 días hábiles para el acceso y de los 5 días hábiles para corregir o eliminar datos.</p>
+  <p>También podés retirar en cualquier momento los permisos que diste: las notificaciones, desde la configuración de Android, y el consentimiento de anuncios, desde Ajustes de la app cuando corresponde por tu región.</p>
+  <p><strong>Argentina.</strong> Tratamos tus datos según la Ley 25.326 de Protección de los Datos Personales, con tu consentimiento al usar la app y para prestarte el servicio que pediste. La Agencia de Acceso a la Información Pública, órgano de control de esa ley, atiende las denuncias y reclamos de quienes vean afectados sus derechos.</p>
 
   <h2><span class="num">9.</span> Menores de edad</h2>
   <p>Mis Gastos no está dirigida a niños menores de 13 años y no recolectamos a sabiendas datos de menores de esa edad. Si creés que un menor nos dio sus datos, contactanos para eliminarlos.</p>
 
   <h2><span class="num">10.</span> Cambios a esta política</h2>
-  <p>Podemos actualizar esta política cuando cambiemos alguna función de la app o algún proveedor. Vamos a actualizar la fecha al inicio de este documento cada vez que eso pase.</p>
+  <p>Podemos actualizar esta política cuando cambiemos alguna función de la app o algún proveedor. Vamos a actualizar la fecha al inicio de este documento cada vez que eso pase y, si el cambio es importante (por ejemplo, un proveedor nuevo que reciba tus datos), te lo vamos a avisar dentro de la app.</p>
 
   <h2><span class="num">11.</span> Contacto</h2>
   <div class="contact-card">
